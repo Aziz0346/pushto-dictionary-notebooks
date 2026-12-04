@@ -1,8 +1,30 @@
 # Explore the Pushto Dictionary in Python
 
-A real, runnable notebook for [pushtodictionary.com](https://pushtodictionary.com) — a free trilingual Pashto dictionary with 126,000+ entries, Kandahari & Peshawari pronunciations, and English & Urdu meanings.
+A real, runnable notebook for [pushtodictionary.com](https://pushtodictionary.com) — a free-to-read trilingual Pashto dictionary with 126,232 entries, IPA transcription with dialect variation noted per entry, and English & Urdu meanings.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aziz0346/pushto-dictionary-notebooks/blob/main/pushto-dictionary-explore-pashto-words.ipynb)
+
+## Licensing — please read first
+
+- **This sample** (the 1,000-word CSV/JSON in this repo, the notebook, and the OmegaT pack built from the sample) is released under **CC BY 4.0** — free to use with credit to pushtodictionary.com. See `LICENSE`.
+- **The full Pushto Dictionary lexicon** (126,232 entries, 197,679 senses, 29,557 proverbs, 504,916 inflections) is **proprietary, all rights reserved**. It is free to read, search and cite at [pushtodictionary.com](https://pushtodictionary.com); bulk use, API access and dataset licensing are available on request via [pushtodictionary.com/academic](https://pushtodictionary.com/academic). This sample is the only part of the lexicon released openly — please do not treat it as the full lexicon.
+
+## Data card — the 1,000-word sample
+
+| Column | Meaning | Filled (of 1,000 rows) |
+|---|---|---|
+| `pashto` | Pashto headword (Arabic script) | 1,000 |
+| `romanization` | Latin romanization where the site records one | 795 |
+| `english` | English gloss | 1,000 |
+| `urdu` | Urdu gloss where available | 779 |
+| `pos` | Part of speech where recorded | 855 |
+| `url` | Live word page on pushtodictionary.com | 1,000 |
+| `source` | Row provenance | — |
+
+- **Formats:** CSV (`pushto-dictionary-1000-words.csv`) and JSON (`pushto-dictionary-1000-words.json`), identical rows. Also archived on Zenodo with a DOI: [10.5281/zenodo.24692597](https://doi.org/10.5281/zenodo.24692597), and mirrored on Hugging Face: [Aziz0346/pushto-dictionary-1000-words](https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words).
+- **Provenance:** compiled from authoritative published Pashto dictionaries and reviewed by the editor (a native Pashto speaker); see "Where the sample came from" below. Empty fields are genuinely empty — nothing is invented to fill a cell.
+- **Limitations:** each entry carries one IPA transcription with dialect variation noted (Southwestern/Kandahar vs Northeastern/Peshawar), not two full dialect transcriptions. The dictionary is young (launched 15 Nov 2026) and maintains a corrections process at corrections@pushtodictionary.com; a cleaned 5,000-word v2.0.0 with a public changelog is in preparation.
+- **Citation:** Aziz Ur Rehman (2026). *Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)*. Zenodo. https://doi.org/10.5281/zenodo.24692597
 
 ## What is in this repo
 
