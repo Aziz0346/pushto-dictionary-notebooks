@@ -13,6 +13,8 @@ A real, runnable notebook for [pushtodictionary.com](https://pushtodictionary.co
 | `pushto-dictionary-1000-words.json` | Same sample as JSON. |
 | `LICENSE` | CC BY 4.0 — the sample is free to use with credit to pushtodictionary.com. |
 
+- OmegaT glossary pack (StarDict, DSL, TBX): omegat-pack/ — built from the CC BY 4.0 1,000-word sample.
+
 ## What the notebook does
 
 1. **Loads the 1,000-word sample** (local file, or the raw GitHub URL as fallback).
